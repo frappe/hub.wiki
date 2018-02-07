@@ -45,7 +45,6 @@
 - [ ] Data Storage Optimizataion
 - [ ] Hub Learning Centre for Purchasers and Sellers? (Video Demonstration and Help)
 - [ ] Allow read-only HUB for everyone
-- [ ] 
 
 ### Hub URL?
 
