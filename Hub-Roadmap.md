@@ -1,4 +1,7 @@
+- [ ] Hub Registration (Spam Free)
 ### hubmarket.org (Website Page)
+
+
 - [ ] Product Listing (Smart Product Listing for each Company/User?)
 - [ ] Company Pages
 - [ ] About Us Page (for hubmarket.org)
