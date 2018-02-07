@@ -52,3 +52,6 @@
 ### Hub URL?
 
 ### HUB LOGO
+
+### Hub Messaging
+- [ ] Company to Company Messaging (Add to Hub Settings).
